@@ -358,10 +358,12 @@ const SPACINGS = [
 
 /* ---------- persisted settings + reading position ---------- */
 const PKEY = "harmony.prefs";
-const DEFAULTS = {theme:"candlelight", space:"snug", tr:BUNDLE.meta.base, both:false,
-                  cmp:TRANSLATIONS.map(t=>t.code),   // which ones Compare includes
+const DEFAULTS = {theme:"slate", space:"snug", tr:BUNDLE.meta.base,
+                  both:true,                         // compare mode on...
+                  cmp:[BUNDLE.meta.base],            // ...but with the base text alone
                   settings:true,                     // settings bar visible?
-                  vbreak:false, noVn:false, noWj:false,
+                  vbreak:true,                       // one verse per line
+                  noVn:false, noWj:false,            // verse numbers and red letter on
                   scrollTop:0, activeRef:null, activeEvent:null};
 let prefs = Object.assign({}, DEFAULTS);
 try{ Object.assign(prefs, JSON.parse(localStorage.getItem(PKEY)||"{}")); }catch(e){}
