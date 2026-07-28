@@ -1,0 +1,14 @@
+# Source documents — re-downloadable with build/fetch_sources.sh (~85 MB)
+ParallelGospels.pdf
+kjv-usfm/
+bsb-usfm/
+web-usfm/
+*.zip
+
+# Intermediates derived from the PDF by pdftotext
+pg-bbox.xml
+pg-layout.txt
+
+# Local scratch
+__pycache__/
+.DS_Store

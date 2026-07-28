@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 Chase
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This licence covers the code in this repository only.
+
+The harmony's structure — the selection and ordering of the 136 events, their
+titles, the parallel references, and the verse-level alignment in data/ — is the
+work of Robert M. Sutherland, "A Four-column Parallel and Chronological Harmony
+of the Gospels of Matthew, Mark, Luke and John" (2020), reproduced under his
+grant of permission conditioned on acknowledgment of his authorship.
+
+The biblical texts (King James Version 1769; Berean Standard Bible) are in the
+public domain. The icon is CC0. See README.md for full credits.

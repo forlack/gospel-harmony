@@ -1,0 +1,1902 @@
+[
+ {
+  "id": 1,
+  "title": "Authorial introductions",
+  "refs": {
+   "MAT": [
+    "1:1"
+   ],
+   "MRK": [
+    "1:1"
+   ],
+   "LUK": [
+    "1:1-4"
+   ],
+   "JHN": [
+    "1:1-18"
+   ]
+  },
+  "page": 72,
+  "rawRefs": "Matthew 1:1; Mark 1:1; Luke 1:1-4; John 1:1-18"
+ },
+ {
+  "id": 2,
+  "title": "Jesus' genealogy",
+  "refs": {
+   "MAT": [
+    "1:2-17"
+   ],
+   "LUK": [
+    "3:23-38"
+   ]
+  },
+  "page": 76,
+  "rawRefs": "Matthew 1:2-17; Luke 3:23-38"
+ },
+ {
+  "id": 3,
+  "title": "The angel's revelation to Zechariah and his response",
+  "refs": {
+   "LUK": [
+    "1:5-25"
+   ]
+  },
+  "page": 80,
+  "rawRefs": "Luke 1:5-25"
+ },
+ {
+  "id": 4,
+  "title": "The angel's revelation to Mary and her response",
+  "refs": {
+   "LUK": [
+    "1:26-56"
+   ]
+  },
+  "page": 81,
+  "rawRefs": "Luke 1:26-56"
+ },
+ {
+  "id": 5,
+  "title": "The angel's revelation to Joseph and his response",
+  "refs": {
+   "MAT": [
+    "1:18-25"
+   ]
+  },
+  "page": 83,
+  "rawRefs": "Matthew 1:18-25"
+ },
+ {
+  "id": 6,
+  "title": "The birth of John the Baptist and Zechariah's response",
+  "refs": {
+   "LUK": [
+    "1:57-80"
+   ]
+  },
+  "page": 84,
+  "rawRefs": "Luke 1:57-80"
+ },
+ {
+  "id": 7,
+  "title": "Caesar's census and the birth of Jesus",
+  "refs": {
+   "LUK": [
+    "2:1-7"
+   ]
+  },
+  "page": 85,
+  "rawRefs": "Luke 2:1-7"
+ },
+ {
+  "id": 8,
+  "title": "The angel's revelation to the Bethlehem shepherds and their discovery of Jesus",
+  "refs": {
+   "LUK": [
+    "2:8-20"
+   ]
+  },
+  "page": 86,
+  "rawRefs": "Luke 2:8-20"
+ },
+ {
+  "id": 9,
+  "title": "Jesus' circumcision in the Temple and Simeon's and Anna's discovery of Jesus",
+  "refs": {
+   "LUK": [
+    "2:21-39"
+   ]
+  },
+  "page": 88,
+  "rawRefs": "Luke 2:21-39"
+ },
+ {
+  "id": 10,
+  "title": "Wise men journey from the east and their discovery of Jesus",
+  "refs": {
+   "MAT": [
+    "2:1-12"
+   ]
+  },
+  "page": 89,
+  "rawRefs": "Matthew 2:1-12"
+ },
+ {
+  "id": 11,
+  "title": "Joseph, Mary and Jesus flee into Egypt and return",
+  "refs": {
+   "MAT": [
+    "2:13-23"
+   ]
+  },
+  "page": 91,
+  "rawRefs": "Matthew 2:13-23"
+ },
+ {
+  "id": 12,
+  "title": "Jesus' early life in Nazareth",
+  "refs": {
+   "LUK": [
+    "2:39-40"
+   ]
+  },
+  "page": 92,
+  "rawRefs": "Luke 2:39-40"
+ },
+ {
+  "id": 13,
+  "title": "Jesus' trip to Jerusalem at age 12",
+  "refs": {
+   "LUK": [
+    "2:41-51"
+   ]
+  },
+  "page": 92,
+  "rawRefs": "Luke 2:41-51"
+ },
+ {
+  "id": 14,
+  "title": "Jesus' early life in Nazareth continued",
+  "refs": {
+   "LUK": [
+    "2:52"
+   ]
+  },
+  "page": 93,
+  "rawRefs": "Luke 2:52"
+ },
+ {
+  "id": 15,
+  "title": "John the Baptist baptizes Jesus",
+  "refs": {
+   "MAT": [
+    "3:1-17"
+   ],
+   "MRK": [
+    "1:2-11"
+   ],
+   "LUK": [
+    "3:1-22"
+   ],
+   "JHN": [
+    "1:6-14",
+    "1:19-34"
+   ]
+  },
+  "page": 94,
+  "rawRefs": "Matthew 3:1-17; Mark 1:2-11; Luke 3:1-22; John 1:6-14,19-34"
+ },
+ {
+  "id": 16,
+  "title": "Jesus meets his future disciples: Andrew, John, Philip, Nathanael",
+  "refs": {
+   "JHN": [
+    "1:35-51"
+   ]
+  },
+  "page": 110,
+  "rawRefs": "John 1:35-51"
+ },
+ {
+  "id": 17,
+  "title": "Jesus and friends go to a wedding in Cana",
+  "refs": {
+   "JHN": [
+    "2:1-11"
+   ]
+  },
+  "page": 112,
+  "rawRefs": "John 2:1-11"
+ },
+ {
+  "id": 18,
+  "title": "Jesus goes to Capernaum with family and friends",
+  "refs": {
+   "JHN": [
+    "2:12"
+   ]
+  },
+  "page": 113,
+  "rawRefs": "John 2:12"
+ },
+ {
+  "id": 19,
+  "title": "Jesus is tempted by the devil in the wilderness",
+  "refs": {
+   "MAT": [
+    "4:1-11"
+   ],
+   "MRK": [
+    "1:12-13"
+   ],
+   "LUK": [
+    "4:1-13"
+   ]
+  },
+  "page": 113,
+  "rawRefs": "Matthew 4:1-11; Mark 1:12-13; Luke 4:1-13"
+ },
+ {
+  "id": 20,
+  "title": "Jesus cleanses the Temple for the first time",
+  "refs": {
+   "JHN": [
+    "2:13-25"
+   ]
+  },
+  "page": 116,
+  "rawRefs": "John 2:13-25"
+ },
+ {
+  "id": 21,
+  "title": "Jesus meets with Nicodemus the Pharisee that night",
+  "refs": {
+   "JHN": [
+    "2:23-3:21"
+   ]
+  },
+  "page": 122,
+  "rawRefs": "John 2:23-3:21"
+ },
+ {
+  "id": 22,
+  "title": "Jesus instructs his disciples and they baptize",
+  "refs": {
+   "JHN": [
+    "3:22-36"
+   ]
+  },
+  "page": 124,
+  "rawRefs": "John 3:22-36"
+ },
+ {
+  "id": 23,
+  "title": "John is arrested and Jesus leave for Galilee",
+  "refs": {
+   "MAT": [
+    "4:12"
+   ],
+   "MRK": [
+    "1:14"
+   ],
+   "LUK": [
+    "4:14"
+   ],
+   "JHN": [
+    "4:1-3"
+   ]
+  },
+  "page": 125,
+  "rawRefs": "Mt 4:12; Mk 1:14; Lk 4:14; Jn 4:1-3"
+ },
+ {
+  "id": 24,
+  "title": "Jesus meets the Samaritan woman at the well",
+  "refs": {
+   "JHN": [
+    "4:4-42"
+   ]
+  },
+  "page": 126,
+  "rawRefs": "John 4:4-42"
+ },
+ {
+  "id": 25,
+  "title": "Jesus arrives in Galilee",
+  "refs": {
+   "MAT": [
+    "4:12-17"
+   ],
+   "MRK": [
+    "1:14-15"
+   ],
+   "LUK": [
+    "4:14-15"
+   ],
+   "JHN": [
+    "4:43-45"
+   ]
+  },
+  "page": 129,
+  "rawRefs": "Matthew 4:12-17; Mark 1:14-15; Luke 4:14-15; John 4:43-45"
+ },
+ {
+  "id": 26,
+  "title": "Jesus heals a royal official's son",
+  "refs": {
+   "JHN": [
+    "4:46-54"
+   ]
+  },
+  "page": 132,
+  "rawRefs": "John 4:46-54"
+ },
+ {
+  "id": 27,
+  "title": "Jesus calls Simon, Andrew, James and John a second time",
+  "refs": {
+   "MAT": [
+    "4:18-22"
+   ],
+   "MRK": [
+    "1:16-20"
+   ],
+   "LUK": [
+    "5:1-11"
+   ]
+  },
+  "page": 132,
+  "rawRefs": "Matthew 4:18-22; Mark 1:16-20; Luke 5:1-11"
+ },
+ {
+  "id": 28,
+  "title": "Jesus delivers a Capernaum sermon",
+  "refs": {
+   "MRK": [
+    "1:21-28"
+   ],
+   "LUK": [
+    "4:31-37"
+   ]
+  },
+  "page": 135,
+  "rawRefs": "Mark 1:21-28; Luke 4:31-37"
+ },
+ {
+  "id": 29,
+  "title": "Jesus delivers the Sermon on the Mount",
+  "refs": {
+   "MAT": [
+    "4:23-7:29"
+   ]
+  },
+  "page": 137,
+  "rawRefs": "Mathew 4:23-7:29"
+ },
+ {
+  "id": 30,
+  "title": "Jesus heals a leper",
+  "refs": {
+   "MAT": [
+    "8:1-4"
+   ],
+   "MRK": [
+    "1:40-45"
+   ],
+   "LUK": [
+    "5:12-16"
+   ]
+  },
+  "page": 144,
+  "rawRefs": "Matthew 8:1-4; Mark 1:40-45; Luke 5:12-16"
+ },
+ {
+  "id": 31,
+  "title": "Jesus heals a centurion's servant",
+  "refs": {
+   "MAT": [
+    "8:5-13"
+   ],
+   "LUK": [
+    "7:1-10"
+   ]
+  },
+  "page": 146,
+  "rawRefs": "Matthew 8:5-13; Luke 7:1-10"
+ },
+ {
+  "id": 32,
+  "title": "Jesus raises the son of the widow of Nain from the dead",
+  "refs": {
+   "LUK": [
+    "7:11-17"
+   ]
+  },
+  "page": 148,
+  "rawRefs": "Luke 7:11-17"
+ },
+ {
+  "id": 33,
+  "title": "Jesus heals Peter's mother-in-law and others",
+  "refs": {
+   "MAT": [
+    "8:14-17"
+   ],
+   "MRK": [
+    "1:29-34"
+   ],
+   "LUK": [
+    "4:38-44"
+   ]
+  },
+  "page": 149,
+  "rawRefs": "Matthew 8:14-17; Mark 1:29-34; Luke 4:38-44"
+ },
+ {
+  "id": 34,
+  "title": "Jesus crosses the Sea of Galilee, and calms the Sea",
+  "refs": {
+   "MAT": [
+    "8:18-27"
+   ],
+   "MRK": [
+    "4:35-41"
+   ],
+   "LUK": [
+    "8:22-26"
+   ]
+  },
+  "page": 151,
+  "rawRefs": "Matthew 8:18-27; Mark 4:35-41; Luke 8:22-26"
+ },
+ {
+  "id": 35,
+  "title": "Jesus heals two Gergesene/Gadarene demoniacs and their response",
+  "refs": {
+   "MAT": [
+    "8:28-9:1"
+   ],
+   "MRK": [
+    "5:1-20"
+   ],
+   "LUK": [
+    "8:26-39"
+   ]
+  },
+  "page": 154,
+  "rawRefs": "Matthew 8:28-9:1; Mark 5:1-20; Luke 8:26-39"
+ },
+ {
+  "id": 36,
+  "title": "Jesus heals a paralyzed man on a bed and forgives sin",
+  "refs": {
+   "MAT": [
+    "9:1-8"
+   ],
+   "MRK": [
+    "2:1-12"
+   ],
+   "LUK": [
+    "5:17-26"
+   ]
+  },
+  "page": 159,
+  "rawRefs": "Matthew 9:1-8; Mark 2:1-12; Luke 5:17-26"
+ },
+ {
+  "id": 37,
+  "title": "Jesus meets his future disciple Matthew and dines with sinners",
+  "refs": {
+   "MAT": [
+    "9:9-17"
+   ],
+   "MRK": [
+    "2:13-22"
+   ],
+   "LUK": [
+    "5:27-39"
+   ]
+  },
+  "page": 161,
+  "rawRefs": "Matthew 9:9-17; Mark 2:13-22; Luke 5:27-39"
+ },
+ {
+  "id": 38,
+  "title": "Jesus heals a hemorrhaging woman and raises Jairus's daughter from the dead",
+  "refs": {
+   "MAT": [
+    "9:18-26"
+   ],
+   "MRK": [
+    "5:22-43"
+   ],
+   "LUK": [
+    "8:40-56"
+   ]
+  },
+  "page": 165,
+  "rawRefs": "Matthew 9:18-26; Mark 5:22-43; Luke 8:40-56"
+ },
+ {
+  "id": 39,
+  "title": "Jesus heals two blind men",
+  "refs": {
+   "MAT": [
+    "9:27-31"
+   ]
+  },
+  "page": 170,
+  "rawRefs": "Matthew 9:27-31"
+ },
+ {
+  "id": 40,
+  "title": "Jesus heals a mute demoniac",
+  "refs": {
+   "MAT": [
+    "9:32-34"
+   ]
+  },
+  "page": 170,
+  "rawRefs": "Matthew 9:32-34"
+ },
+ {
+  "id": 41,
+  "title": "Jesus does a Galilean tour",
+  "refs": {
+   "MAT": [
+    "9:35-38"
+   ]
+  },
+  "page": 171,
+  "rawRefs": "Matthew 9:35-38"
+ },
+ {
+  "id": 42,
+  "title": "Jesus chooses 12 disciples for a Jewish ministry",
+  "refs": {
+   "MAT": [
+    "10:1-42"
+   ],
+   "MRK": [
+    "3:13-19",
+    "6:6-13"
+   ],
+   "LUK": [
+    "6:12-16",
+    "8:1-3",
+    "9:1-6"
+   ]
+  },
+  "page": 171,
+  "rawRefs": "Mt 10:1-42; Mk 3:13-19; 6:6-13; Luke 6:12-16; 8:1-3; 9:1-6"
+ },
+ {
+  "id": 43,
+  "title": "Jesus delivers the Sermon on the Plain",
+  "refs": {
+   "LUK": [
+    "6:17-49"
+   ]
+  },
+  "page": 187,
+  "rawRefs": "Luke 6:17-49"
+ },
+ {
+  "id": 44,
+  "title": "John the Baptist, through disciples, questions Jesus about his ministry",
+  "refs": {
+   "MAT": [
+    "11:1-30"
+   ],
+   "LUK": [
+    "7:18-35"
+   ]
+  },
+  "page": 190,
+  "rawRefs": "Matthew 11:1-30; Luke 7:18-35"
+ },
+ {
+  "id": 45,
+  "title": "Jesus dines at the house of Simon the Pharisee",
+  "refs": {
+   "LUK": [
+    "7:36-50"
+   ]
+  },
+  "page": 194,
+  "rawRefs": "Luke 7:36-50"
+ },
+ {
+  "id": 46,
+  "title": "Jesus' disciples pluck grain on the Sabbath",
+  "refs": {
+   "MAT": [
+    "12:1-8"
+   ],
+   "MRK": [
+    "2:23-28"
+   ],
+   "LUK": [
+    "6:1-5"
+   ]
+  },
+  "page": 196,
+  "rawRefs": "Matthew 12:1-8; Mark 2:23-28; Luke 6:1-5"
+ },
+ {
+  "id": 47,
+  "title": "Jesus heals a man with a withered hand on the Sabbath",
+  "refs": {
+   "MAT": [
+    "12:9-21"
+   ],
+   "MRK": [
+    "3:1-12"
+   ],
+   "LUK": [
+    "6:6-11"
+   ]
+  },
+  "page": 198,
+  "rawRefs": "Matthew 12:9-21; Mark 3:1-12; Luke 6:6-11"
+ },
+ {
+  "id": 48,
+  "title": "Jesus heals a blind mute demoniac",
+  "refs": {
+   "MAT": [
+    "12:22-50"
+   ],
+   "MRK": [
+    "3:19-35"
+   ]
+  },
+  "page": 201,
+  "rawRefs": "Matthew 12:22-50; Mark 3:19-35"
+ },
+ {
+  "id": 49,
+  "title": "Jesus delivers a series of parables on the kingdom of heaven",
+  "refs": {
+   "MAT": [
+    "13:1-53"
+   ],
+   "MRK": [
+    "4:1-34"
+   ],
+   "LUK": [
+    "8:4-21"
+   ]
+  },
+  "page": 206,
+  "rawRefs": "Matthew 13:1-53; Mark 4:1-34; Luke 8:4-21"
+ },
+ {
+  "id": 50,
+  "title": "Jesus heals and invalid at the pool of Bethesda on the Sabbath",
+  "refs": {
+   "JHN": [
+    "5:1-47"
+   ]
+  },
+  "page": 220,
+  "rawRefs": "John 5:1-47"
+ },
+ {
+  "id": 51,
+  "title": "Jesus delivers a sermon in Nazareth",
+  "refs": {
+   "MAT": [
+    "13:54-58"
+   ],
+   "MRK": [
+    "6:1-6"
+   ],
+   "LUK": [
+    "4:16-30"
+   ]
+  },
+  "page": 223,
+  "rawRefs": "Matthew 13:54-58; Mark 6:1-6; Luke 4:16-30"
+ },
+ {
+  "id": 52,
+  "title": "Herod Antipas's interest in Jesus as John the Baptist returned from the dead",
+  "refs": {
+   "MAT": [
+    "14:1-12"
+   ],
+   "MRK": [
+    "6:14-29"
+   ],
+   "LUK": [
+    "9:7-9"
+   ]
+  },
+  "page": 227,
+  "rawRefs": "Matthew 14:1-12; Mark 6:14-29; Luke 9:7-9"
+ },
+ {
+  "id": 53,
+  "title": "Jesus feeds 5000 and the crowds attempt to make him king",
+  "refs": {
+   "MAT": [
+    "14:13-23"
+   ],
+   "MRK": [
+    "6:30-44"
+   ],
+   "LUK": [
+    "9:10-17"
+   ],
+   "JHN": [
+    "6:1-15"
+   ]
+  },
+  "page": 231,
+  "rawRefs": "Matthew 14:13-23; Mark 6:30-44; Luke 9:10-17; John 6:1-15"
+ },
+ {
+  "id": 54,
+  "title": "Jesus crosses the Sea of Galilee by walking on water",
+  "refs": {
+   "MAT": [
+    "14:24-33"
+   ],
+   "MRK": [
+    "6:45-52"
+   ],
+   "JHN": [
+    "6:16-21"
+   ]
+  },
+  "page": 238,
+  "rawRefs": "Mt 14:24-33; Mk 6:45-52; Jn 6:16-21"
+ },
+ {
+  "id": 55,
+  "title": "Jesus heals the sick in Gennesaret",
+  "refs": {
+   "MAT": [
+    "14:34-36"
+   ],
+   "MRK": [
+    "6:53-56"
+   ]
+  },
+  "page": 242,
+  "rawRefs": "Matthew 14:34-36; Mark 6:53-56"
+ },
+ {
+  "id": 56,
+  "title": "Jesus delivers the Bread of Life sermon in Capernaum",
+  "refs": {
+   "JHN": [
+    "6:22-7:1"
+   ]
+  },
+  "page": 243,
+  "rawRefs": "John 6:22-7:1"
+ },
+ {
+  "id": 57,
+  "title": "Jesus declares the oral and oral ceremonial law obsolete",
+  "refs": {
+   "MAT": [
+    "15:1-20"
+   ],
+   "MRK": [
+    "7:1-23"
+   ]
+  },
+  "page": 246,
+  "rawRefs": "Matthew 15:1-20; Mark 7:1-23"
+ },
+ {
+  "id": 58,
+  "title": "Jesus heals the demoniac child of a Syrophoenician woman",
+  "refs": {
+   "MAT": [
+    "15:21-28"
+   ],
+   "MRK": [
+    "7:24-30"
+   ]
+  },
+  "page": 250,
+  "rawRefs": "Matthew 15:21-28; Mark 7:24-30"
+ },
+ {
+  "id": 59,
+  "title": "Jesus heals the mute, deaf, lame and blind in Decapolis",
+  "refs": {
+   "MAT": [
+    "15:29-31"
+   ],
+   "MRK": [
+    "7:31-37"
+   ]
+  },
+  "page": 251,
+  "rawRefs": "Matthew 15:29-31; Mark 7:31-37"
+ },
+ {
+  "id": 60,
+  "title": "Jesus feeds 4000",
+  "refs": {
+   "MAT": [
+    "15:32-38"
+   ],
+   "MRK": [
+    "8:1-9"
+   ]
+  },
+  "page": 253,
+  "rawRefs": "Matthew 15:32-38; Mark 8:1-9"
+ },
+ {
+  "id": 61,
+  "title": "Jesus talks about the sign of Jonah and the leaven of the Pharisees",
+  "refs": {
+   "MAT": [
+    "15:39-16:12"
+   ],
+   "MRK": [
+    "8:10-21"
+   ],
+   "JHN": [
+    "7:1"
+   ]
+  },
+  "page": 254,
+  "rawRefs": "Matthew 15:39-16:12; Mark 8:10-21; John 7:1"
+ },
+ {
+  "id": 62,
+  "title": "Jesus heals a blind man",
+  "refs": {
+   "MRK": [
+    "8:22-26"
+   ]
+  },
+  "page": 257,
+  "rawRefs": "Mark 8:22-26"
+ },
+ {
+  "id": 63,
+  "title": "Peter confesses Jesus to be the Messiah",
+  "refs": {
+   "MAT": [
+    "16:13-20"
+   ],
+   "MRK": [
+    "8:27-30",
+    "9:18-21"
+   ]
+  },
+  "page": 258,
+  "rawRefs": "Matthew 16:13-20; Mark 8:27-30: Luke 9:18-21"
+ },
+ {
+  "id": 64,
+  "title": "Jesus predicts his death in Jerusalem for the first time",
+  "refs": {
+   "MAT": [
+    "16:21-28",
+    "8:30-9:1",
+    "9:22-27"
+   ]
+  },
+  "page": 260,
+  "rawRefs": "Matthew 16:21-28: Mark 8:30-9:1: Luke 9:22-27"
+ },
+ {
+  "id": 65,
+  "title": "Jesus is transfigured",
+  "refs": {
+   "MAT": [
+    "17:1-13"
+   ],
+   "MRK": [
+    "9:2-13"
+   ],
+   "LUK": [
+    "9:28-36"
+   ]
+  },
+  "page": 263,
+  "rawRefs": "Matthew 17:1-13; Mark 9:2-13; Lk 9:28-36"
+ },
+ {
+  "id": 66,
+  "title": "Jesus heals an epileptic demoniac child",
+  "refs": {
+   "MAT": [
+    "17:14-21"
+   ],
+   "MRK": [
+    "9:14-29"
+   ],
+   "LUK": [
+    "9:37-43"
+   ]
+  },
+  "page": 266,
+  "rawRefs": "Matthew 17:14-21; Mark 9:14-29; Luke 9:37-43"
+ },
+ {
+  "id": 67,
+  "title": "Jesus predicts his death in Jerusalem for a second time",
+  "refs": {
+   "MAT": [
+    "17:21-23"
+   ],
+   "MRK": [
+    "9:30-32"
+   ],
+   "LUK": [
+    "9:43-45"
+   ]
+  },
+  "page": 270,
+  "rawRefs": "Matthew 17:21-23; Mark 9:30-32; Luke 9:43-45"
+ },
+ {
+  "id": 68,
+  "title": "Jesus pays the temple tax",
+  "refs": {
+   "MAT": [
+    "17:24-27"
+   ]
+  },
+  "page": 271,
+  "rawRefs": "Matthew 17:24-27"
+ },
+ {
+  "id": 69,
+  "title": "The disciples' dispute over who is the greatest in the kingdom of heaven",
+  "refs": {
+   "MAT": [
+    "18:1-22"
+   ],
+   "MRK": [
+    "9:33-50"
+   ],
+   "LUK": [
+    "9:46-50"
+   ]
+  },
+  "page": 272,
+  "rawRefs": "Matthew 18:1-22; Mark 9:33-50; Luke 9:46-50"
+ },
+ {
+  "id": 70,
+  "title": "Jesus contemplates going to Jerusalem for Tabernacles, leaves Galilee",
+  "refs": {
+   "JHN": [
+    "7:1-13"
+   ]
+  },
+  "page": 283,
+  "rawRefs": "John 7:1-13"
+ },
+ {
+  "id": 71,
+  "title": "Jesus at the Feast of Tabernacles: the political controversy",
+  "refs": {
+   "JHN": [
+    "7:14-36"
+   ]
+  },
+  "page": 284,
+  "rawRefs": "John 7:14-36"
+ },
+ {
+  "id": 72,
+  "title": "Jesus at the Feast of Tabernacles: the water controversy",
+  "refs": {
+   "JHN": [
+    "7:37-58"
+   ]
+  },
+  "page": 285,
+  "rawRefs": "John 7:37-58"
+ },
+ {
+  "id": 73,
+  "title": "Jesus at the Feast of Tabernacles: the woman caught in adultery",
+  "refs": {
+   "JHN": [
+    "7:59-8:11"
+   ]
+  },
+  "page": 287,
+  "rawRefs": "John 7:59-8:11"
+ },
+ {
+  "id": 74,
+  "title": "Jesus at the Feast of Tabernacles: the light of the world controversy",
+  "refs": {
+   "JHN": [
+    "8:12-59"
+   ]
+  },
+  "page": 288,
+  "rawRefs": "John 8:12-59"
+ },
+ {
+  "id": 75,
+  "title": "Jesus at the Feast of Tabernacles: the man born blind controversy",
+  "refs": {
+   "JHN": [
+    "9:1-10:6"
+   ]
+  },
+  "page": 291,
+  "rawRefs": "John 9:1-10:6"
+ },
+ {
+  "id": 76,
+  "title": "Jesus goes to Jerusalem for the Feast of Dedication",
+  "refs": {
+   "JHN": [
+    "10:7-42"
+   ]
+  },
+  "page": 296,
+  "rawRefs": "John 10:7-42"
+ },
+ {
+  "id": 77,
+  "title": "Jesus begins his final journey to Jerusalem",
+  "refs": {
+   "MAT": [
+    "19:1"
+   ],
+   "MRK": [
+    "10:1"
+   ],
+   "LUK": [
+    "9:51-52"
+   ]
+  },
+  "page": 298,
+  "rawRefs": "Matthew 19:1; Mark 10:1; Luke 9:51-52"
+ },
+ {
+  "id": 78,
+  "title": "Jesus in Samaria and reprimands James and John, the sons of thunder",
+  "refs": {
+   "LUK": [
+    "9:51-62"
+   ]
+  },
+  "page": 298,
+  "rawRefs": "Luke 9:51-62"
+ },
+ {
+  "id": 79,
+  "title": "Jesus picks 70 disciples for a Samaritan ministry",
+  "refs": {
+   "LUK": [
+    "10:1-24"
+   ]
+  },
+  "page": 299,
+  "rawRefs": "Luke 10:1-24"
+ },
+ {
+  "id": 80,
+  "title": "Jesus and the parable of the Good Samaritan",
+  "refs": {
+   "LUK": [
+    "10:25-37"
+   ]
+  },
+  "page": 301,
+  "rawRefs": "Luke 10:25-37"
+ },
+ {
+  "id": 81,
+  "title": "Jesus visits with Mary and Martha",
+  "refs": {
+   "LUK": [
+    "10:38-42"
+   ]
+  },
+  "page": 302,
+  "rawRefs": "Luke 10:38-42"
+ },
+ {
+  "id": 82,
+  "title": "Jesus teaches on the power of prayer",
+  "refs": {
+   "LUK": [
+    "11:1-13"
+   ]
+  },
+  "page": 303,
+  "rawRefs": "Luke 11:1-13"
+ },
+ {
+  "id": 83,
+  "title": "Jesus exorcises a demoniac and is challenged",
+  "refs": {
+   "LUK": [
+    "11:14-36"
+   ]
+  },
+  "page": 304,
+  "rawRefs": "Luke 11:14-36"
+ },
+ {
+  "id": 84,
+  "title": "Jesus dines with a Pharisee",
+  "refs": {
+   "LUK": [
+    "11:37-54"
+   ]
+  },
+  "page": 306,
+  "rawRefs": "Luke 11:37-54"
+ },
+ {
+  "id": 85,
+  "title": "Jesus teaches about blasphemy against the Spirit",
+  "refs": {
+   "LUK": [
+    "12:1-12"
+   ]
+  },
+  "page": 307,
+  "rawRefs": "Luke 12:1-12"
+ },
+ {
+  "id": 86,
+  "title": "Jesus delivers a series of parables",
+  "refs": {
+   "LUK": [
+    "12:13-13:9"
+   ]
+  },
+  "page": 308,
+  "rawRefs": "Luke 12:13-13:9"
+ },
+ {
+  "id": 87,
+  "title": "Jesus heals a crippled woman on the Sabbath",
+  "refs": {
+   "LUK": [
+    "13:10-17"
+   ]
+  },
+  "page": 312,
+  "rawRefs": "Luke 13:10-17"
+ },
+ {
+  "id": 88,
+  "title": "Jesus delivers a further series of parables",
+  "refs": {
+   "LUK": [
+    "13:18-21"
+   ]
+  },
+  "page": 313,
+  "rawRefs": "Luke 13:18-21"
+ },
+ {
+  "id": 89,
+  "title": "Jesus speaks of the narrow gate to heaven",
+  "refs": {
+   "LUK": [
+    "13:22-30"
+   ]
+  },
+  "page": 313,
+  "rawRefs": "Luke 13:22-30"
+ },
+ {
+  "id": 90,
+  "title": "Jesus is warned about Herod Antipas and laments over Jerusalem",
+  "refs": {
+   "LUK": [
+    "13:31-35"
+   ]
+  },
+  "page": 314,
+  "rawRefs": "Luke 13:31-35"
+ },
+ {
+  "id": 91,
+  "title": "Jesus a man with dropsy on the Sabbath",
+  "refs": {
+   "LUK": [
+    "14:1-6"
+   ]
+  },
+  "page": 314,
+  "rawRefs": "Luke 14:1-6"
+ },
+ {
+  "id": 92,
+  "title": "Jesus delivers a further series of parables",
+  "refs": {
+   "LUK": [
+    "14:7-17:10"
+   ]
+  },
+  "page": 315,
+  "rawRefs": "Luke 14:7-17:10"
+ },
+ {
+  "id": 93,
+  "title": "Jesus heals 10 lepers",
+  "refs": {
+   "LUK": [
+    "17:11-19"
+   ]
+  },
+  "page": 322,
+  "rawRefs": "Luke 17:11-19"
+ },
+ {
+  "id": 94,
+  "title": "Jesus speaks of the coming of the Son of Man",
+  "refs": {
+   "LUK": [
+    "17:20-37"
+   ]
+  },
+  "page": 323,
+  "rawRefs": "Luke 17:20-37"
+ },
+ {
+  "id": 95,
+  "title": "Jesus delivers a further series of parables",
+  "refs": {
+   "LUK": [
+    "18:1-14"
+   ]
+  },
+  "page": 324,
+  "rawRefs": "Luke 18:1-14"
+ },
+ {
+  "id": 96,
+  "title": "Jesus speaks on marriage, divorce, celibacy and blesses children",
+  "refs": {
+   "MAT": [
+    "19:3-15"
+   ],
+   "MRK": [
+    "10:2-16"
+   ],
+   "LUK": [
+    "18:15-17"
+   ]
+  },
+  "page": 325,
+  "rawRefs": "Matthew 19:3-15; Mark 10:2-16; Luke 18:15-17"
+ },
+ {
+  "id": 97,
+  "title": "Jesus encounters a rich ruler",
+  "refs": {
+   "MAT": [
+    "19:16-30"
+   ],
+   "MRK": [
+    "10:17-31"
+   ],
+   "LUK": [
+    "18:18-30"
+   ]
+  },
+  "page": 329,
+  "rawRefs": "Matthew 19:16-30; Mark 10:17-31; Luke 18:18-30"
+ },
+ {
+  "id": 98,
+  "title": "Jesus delivers the parable of labourers in the vineyard",
+  "refs": {
+   "MAT": [
+    "20:1-16"
+   ]
+  },
+  "page": 334,
+  "rawRefs": "Matthew 20:1-16"
+ },
+ {
+  "id": 99,
+  "title": "Jesus raises Lazarus from the dead",
+  "refs": {
+   "JHN": [
+    "11:1-57"
+   ]
+  },
+  "page": 335,
+  "rawRefs": "John 11:1-57"
+ },
+ {
+  "id": 100,
+  "title": "Jesus predicts his death in Jerusalem a third time",
+  "refs": {
+   "MAT": [
+    "20:17-19"
+   ],
+   "MRK": [
+    "10:32-34"
+   ],
+   "LUK": [
+    "18:31-34"
+   ]
+  },
+  "page": 339,
+  "rawRefs": "Matthew 20:17-19; Mark 10:32-34; Luke 18:31-34"
+ },
+ {
+  "id": 101,
+  "title": "James and John vie for positions in the kingdom of heaven",
+  "refs": {
+   "MAT": [
+    "20:20-28"
+   ],
+   "MRK": [
+    "10:35-45"
+   ]
+  },
+  "page": 340,
+  "rawRefs": "Matthew 20:20-28; Mark 10:35-45"
+ },
+ {
+  "id": 102,
+  "title": "Jesus heals a blind man Bartimaus",
+  "refs": {
+   "MAT": [
+    "20:29-34"
+   ],
+   "MRK": [
+    "10:46-52"
+   ],
+   "LUK": [
+    "18:35-43"
+   ]
+  },
+  "page": 342,
+  "rawRefs": "Matthew 20:29-34; Mark 10:46-52; Luke 18:35-43"
+ },
+ {
+  "id": 103,
+  "title": "Jesus meets a future disciple Zacchaeus",
+  "refs": {
+   "LUK": [
+    "19:1-10"
+   ]
+  },
+  "page": 344,
+  "rawRefs": "Luke 19:1-10"
+ },
+ {
+  "id": 104,
+  "title": "Jesus delivers the parable of the 10 servants",
+  "refs": {
+   "LUK": [
+    "19:11-28"
+   ]
+  },
+  "page": 345,
+  "rawRefs": "Luke 19:11-28"
+ },
+ {
+  "id": 105,
+  "title": "Jesus is anointed the first time",
+  "refs": {
+   "JHN": [
+    "12:1-11"
+   ]
+  },
+  "page": 346,
+  "rawRefs": "John 12:1-11"
+ },
+ {
+  "id": 106,
+  "title": "Jesus enters Jerusalem triumphantly",
+  "refs": {
+   "MAT": [
+    "21:1-11"
+   ],
+   "MRK": [
+    "11:1-11"
+   ],
+   "LUK": [
+    "19:29-44"
+   ],
+   "JHN": [
+    "12:12-19"
+   ]
+  },
+  "page": 347,
+  "rawRefs": "Mt 21:1-11; Mk 11:1-11; Lk 19:29-44; Jn 12:12-19"
+ },
+ {
+  "id": 107,
+  "title": "Greeks come to Jesus through Philip",
+  "refs": {
+   "JHN": [
+    "12:20-50"
+   ]
+  },
+  "page": 356,
+  "rawRefs": "John 12:20-50"
+ },
+ {
+  "id": 108,
+  "title": "Jesus cleanses the temple a second time",
+  "refs": {
+   "MAT": [
+    "21:12-27"
+   ],
+   "MRK": [
+    "11:12-19"
+   ],
+   "LUK": [
+    "19:45-48"
+   ]
+  },
+  "page": 358,
+  "rawRefs": "Matthew 21:12-27; Mark 11:12-19; Luke 19:45-48"
+ },
+ {
+  "id": 109,
+  "title": "Jesus delivers the parable of the fig tree",
+  "refs": {
+   "MAT": [
+    "21:18-22"
+   ],
+   "MRK": [
+    "11:12-14",
+    "11:20-26"
+   ]
+  },
+  "page": 361,
+  "rawRefs": "Matthew 21:18-22; Mark 11:12-14, 20-26"
+ },
+ {
+  "id": 110,
+  "title": "Jesus comments on his authority and relationship to John the Baptist",
+  "refs": {
+   "MAT": [
+    "21:23-27"
+   ],
+   "MRK": [
+    "11:27-33"
+   ],
+   "LUK": [
+    "20:1-8"
+   ]
+  },
+  "page": 362,
+  "rawRefs": "Matthew 21:23-27; Mk 11:27-33; Lk 20:1-8"
+ },
+ {
+  "id": 111,
+  "title": "Jesus delivers the parable of the 2 sons",
+  "refs": {
+   "MAT": [
+    "21:28-32"
+   ]
+  },
+  "page": 364,
+  "rawRefs": "Matthew 21:28-32"
+ },
+ {
+  "id": 112,
+  "title": "Jesus delivers the parable of the vineyard",
+  "refs": {
+   "MAT": [
+    "21:33-46"
+   ],
+   "MRK": [
+    "12:1-12"
+   ],
+   "LUK": [
+    "20:9-19"
+   ]
+  },
+  "page": 365,
+  "rawRefs": "Matthew 21:33-46; Mark 12:1-12; Luke 20:9-19"
+ },
+ {
+  "id": 113,
+  "title": "Jesus delivers the parable of the banquet",
+  "refs": {
+   "MAT": [
+    "22:1-14"
+   ]
+  },
+  "page": 369,
+  "rawRefs": "Matthew 22:1-14"
+ },
+ {
+  "id": 114,
+  "title": "Jesus comments on the payment of taxes to Caesar",
+  "refs": {
+   "MAT": [
+    "22:15-22"
+   ],
+   "MRK": [
+    "12:13-17"
+   ],
+   "LUK": [
+    "20:20-26"
+   ]
+  },
+  "page": 370,
+  "rawRefs": "Matthew 22:15-22; Mark 12:13-17; Luke 20:20-26"
+ },
+ {
+  "id": 115,
+  "title": "Jesus comments on the afterlife",
+  "refs": {
+   "MAT": [
+    "22:23-33"
+   ],
+   "MRK": [
+    "12:18-27"
+   ],
+   "LUK": [
+    "20:27-40"
+   ]
+  },
+  "page": 372,
+  "rawRefs": "Matthew 22:23-33; Mark 12:18-27; Luke 20:27-40"
+ },
+ {
+  "id": 116,
+  "title": "Jesus comments on the greatest commandment",
+  "refs": {
+   "MAT": [
+    "22:34-40"
+   ],
+   "MRK": [
+    "12:28-34"
+   ]
+  },
+  "page": 375,
+  "rawRefs": "Matthew 22:34-40; Mark 12:28-34"
+ },
+ {
+  "id": 117,
+  "title": "Jesus comments on David's son and David's lord",
+  "refs": {
+   "MAT": [
+    "22:41",
+    "22:46"
+   ],
+   "MRK": [
+    "12:35-37"
+   ],
+   "LUK": [
+    "20:41-44"
+   ]
+  },
+  "page": 376,
+  "rawRefs": "Matthew 22:41:46; Mark 12:35-37; Luke 20:41-44"
+ },
+ {
+  "id": 118,
+  "title": "Jesus condemns the Pharisees",
+  "refs": {
+   "MAT": [
+    "23:1-39"
+   ],
+   "MRK": [
+    "12:38-40"
+   ],
+   "LUK": [
+    "20:45-47"
+   ]
+  },
+  "page": 378,
+  "rawRefs": "Matthew 23:1-39; Mark 12:38-40; Luke 20:45-47"
+ },
+ {
+  "id": 119,
+  "title": "Jesus comments on the widow's mite",
+  "refs": {
+   "MRK": [
+    "12:41-44"
+   ],
+   "LUK": [
+    "21:1-4"
+   ]
+  },
+  "page": 386,
+  "rawRefs": "Mark 12:41-44; Luke 21:1-4"
+ },
+ {
+  "id": 120,
+  "title": "Jesus delivers the Olivet discourse to his disciples",
+  "refs": {
+   "MAT": [
+    "24:1-25:30"
+   ],
+   "MRK": [
+    "13:1-37"
+   ],
+   "LUK": [
+    "21:5-38"
+   ]
+  },
+  "page": 387,
+  "rawRefs": "Matthew 24:1-25:30; Mark 13:1-37; Luke 21:5-38"
+ },
+ {
+  "id": 121,
+  "title": "Jesus's opponents finalize their plot to kill",
+  "refs": {
+   "MAT": [
+    "26:1-5",
+    "26:14-16"
+   ],
+   "MRK": [
+    "14:1-2",
+    "14:10-11"
+   ],
+   "LUK": [
+    "22:1-6"
+   ]
+  },
+  "page": 408,
+  "rawRefs": "Matthew 26:1-5,14-16; Mark 14:1-2,10-11; Luke 22:1-6"
+ },
+ {
+  "id": 122,
+  "title": "Jesus is anointed a second time",
+  "refs": {
+   "MAT": [
+    "26:6-13"
+   ],
+   "MRK": [
+    "14:3-9"
+   ]
+  },
+  "page": 410,
+  "rawRefs": "Matthew 26:6-13; Mark 14:3-9"
+ },
+ {
+  "id": 123,
+  "title": "Jesus celebrates the Last Supper",
+  "refs": {
+   "MAT": [
+    "26:17-35"
+   ],
+   "MRK": [
+    "14:12-31"
+   ],
+   "LUK": [
+    "22:7-38"
+   ],
+   "JHN": [
+    "13:1-17:26"
+   ]
+  },
+  "page": 414,
+  "rawRefs": "Matthew 26:17-35; Mark 14:12-31; Luke 22:7-38; John 13:1-17:26"
+ },
+ {
+  "id": 124,
+  "title": "Jesus is arrested in the Garden of Gethsemene",
+  "refs": {
+   "MAT": [
+    "26:36-56"
+   ],
+   "MRK": [
+    "14:32-52"
+   ],
+   "LUK": [
+    "22:39-53"
+   ],
+   "JHN": [
+    "18:1-12"
+   ]
+  },
+  "page": 468,
+  "rawRefs": "Matthew 26:36-56; Mark 14:32-52; Luke 22:39-53; John 18:1-12"
+ },
+ {
+  "id": 125,
+  "title": "Jesus' Jewish trial before Caiaphas",
+  "refs": {
+   "MAT": [
+    "26:57-27:2"
+   ],
+   "MRK": [
+    "14:53-15:1"
+   ],
+   "LUK": [
+    "22:54-71"
+   ],
+   "JHN": [
+    "18:13-26"
+   ]
+  },
+  "page": 479,
+  "rawRefs": "Matthew 26:57-27:2; Mark 14:53-15:1; Luke 22:54-71; John 18:13-26"
+ },
+ {
+  "id": 126,
+  "title": "Judas commits suicide",
+  "refs": {
+   "MAT": [
+    "27:3-10"
+   ]
+  },
+  "page": 492,
+  "rawRefs": "Mt 27:3-10"
+ },
+ {
+  "id": 127,
+  "title": "Jesus' Roman trial before Pilate",
+  "refs": {
+   "MAT": [
+    "27:11-31"
+   ],
+   "MRK": [
+    "15:1-20"
+   ],
+   "LUK": [
+    "23:1-25"
+   ],
+   "JHN": [
+    "18:28-19:18"
+   ]
+  },
+  "page": 493,
+  "rawRefs": "Matthew 27:11-31; Mark 15:1-20; Luke 23:1-25; John 18:28-19:18"
+ },
+ {
+  "id": 128,
+  "title": "Jesus is executed by crucifixion",
+  "refs": {
+   "MAT": [
+    "27:31-56"
+   ],
+   "MRK": [
+    "15:21-41"
+   ],
+   "LUK": [
+    "23:26-49"
+   ],
+   "JHN": [
+    "19:18-30"
+   ]
+  },
+  "page": 514,
+  "rawRefs": "Matthew 27:31-56; Mark 15:21-41; Luke 23:26-49; John 19:18-30"
+ },
+ {
+  "id": 129,
+  "title": "Jesus is buried",
+  "refs": {
+   "MAT": [
+    "27:57-66"
+   ],
+   "MRK": [
+    "15:42-47"
+   ],
+   "LUK": [
+    "23:50-56"
+   ],
+   "JHN": [
+    "19:31-42"
+   ]
+  },
+  "page": 530,
+  "rawRefs": "Matthew 27:57-66; Mark 15:42-47; Luke 23:50-56; John 19:31-42"
+ },
+ {
+  "id": 130,
+  "title": "Various women, Peter, John at the empty tomb and Jesus appears",
+  "refs": {
+   "MAT": [
+    "28:1-15"
+   ],
+   "MRK": [
+    "16:9-11"
+   ],
+   "LUK": [
+    "24:1-12"
+   ],
+   "JHN": [
+    "20:1-18"
+   ]
+  },
+  "page": 538,
+  "rawRefs": "Mt 28:1-15; Mk 16:9-11; Luke 24:1-12; John 20:1-18"
+ },
+ {
+  "id": 131,
+  "title": "Jesus appears to 2 disciples on the road to Emmaus",
+  "refs": {
+   "MRK": [
+    "16:12-13"
+   ],
+   "LUK": [
+    "24:13-35"
+   ]
+  },
+  "page": 551,
+  "rawRefs": "Mark 16:12-13; Luke 24:13-35"
+ },
+ {
+  "id": 132,
+  "title": "Jesus appears to the disciples in Jerusalem absent Thomas",
+  "refs": {
+   "MRK": [
+    "16:14-18"
+   ],
+   "LUK": [
+    "24:33-49"
+   ],
+   "JHN": [
+    "20:19-23"
+   ]
+  },
+  "page": 555,
+  "rawRefs": "Mark 16:14-18; Luke 24:33-49; John 20:19-23"
+ },
+ {
+  "id": 133,
+  "title": "Jesus appears to the disciples in Jerusalem with Thomas",
+  "refs": {
+   "JHN": [
+    "20:24-30"
+   ]
+  },
+  "page": 559,
+  "rawRefs": "John 20:24-30"
+ },
+ {
+  "id": 134,
+  "title": "Jesus appears to the disciples in Galilee",
+  "refs": {
+   "JHN": [
+    "21:1-25"
+   ]
+  },
+  "page": 560,
+  "rawRefs": "John 21:1-25"
+ },
+ {
+  "id": 135,
+  "title": "Jesus appears and delivers the great commission",
+  "refs": {
+   "MAT": [
+    "28:16-20"
+   ],
+   "MRK": [
+    "16:15-18"
+   ]
+  },
+  "page": 563,
+  "rawRefs": "Matthew 28:16-20; Mk 16:15-18"
+ },
+ {
+  "id": 136,
+  "title": "Jesus appears and ascends to heaven",
+  "refs": {
+   "MRK": [
+    "16:19-20"
+   ],
+   "LUK": [
+    "24:50-53"
+   ],
+   "ACT": [
+    "1:1-12"
+   ]
+  },
+  "page": 563,
+  "rawRefs": "Mark 16:19-20; Luke 24:50-53; Acts 1:1-12"
+ }
+]

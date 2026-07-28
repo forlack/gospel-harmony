@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Latin cross, classic proportions: crossbar at the upper third, longer foot.
+       Drawn heavy and open so it stays legible at 16px in a browser tab. -->
+  <rect width="64" height="64" rx="13" fill="#14120f"/>
+  <g fill="#e0a95f">
+    <rect x="28.5" y="9" width="7.5" height="46" rx="1.5"/>
+    <rect x="16"   y="23" width="32"   height="7.5" rx="1.5"/>
+  </g>
+</svg>
