@@ -15,14 +15,37 @@ GOSPELS = {'MAT': '70-MAT', 'MRK': '71-MRK', 'LUK': '72-LUK', 'JHN': '73-JHN'}
 NAMES = {'MAT': 'Matthew', 'MRK': 'Mark', 'LUK': 'Luke', 'JHN': 'John'}
 
 
+# \wj marks the words of Jesus *within* a verse — "And he said unto them" sits outside
+# it. The boundaries are carried through as sentinels so the reader can colour only the
+# speech; a whole-verse flag would redden the surrounding narration too.
+WJ_OPEN, WJ_CLOSE = '\u0001', '\u0002'
+
+
 def clean(s):
     s = re.sub(r'\\f\s.*?\\f\*', '', s, flags=re.S)      # footnotes
     s = re.sub(r'\\x\s.*?\\x\*', '', s, flags=re.S)      # cross-references
+    s = re.sub(r'\\\+?wj\*', WJ_CLOSE, s)                # close before open: \wj is a
+    s = re.sub(r'\\\+?wj\b\s*', WJ_OPEN, s)              # prefix of \wj*
     # strip Strong's tagging, keep the word. \+w is the nested form used inside \wj
     s = re.sub(r'\\\+?w\s([^|\\]*?)(\|[^\\]*?)?\\\+?w\*', r'\1', s)
     s = re.sub(r'\\\+?[a-z]+[0-9]*\*?', '', s)           # any remaining markers
     s = s.replace('¶', ' ')                         # KJV paragraph pilcrows
-    return re.sub(r'\s+', ' ', s).strip()
+    return re.sub(r'[ \t]+', ' ', s).strip()
+
+
+def balance_wj(s):
+    """Close any span left open at the end of a verse, and open one left dangling.
+
+    A quotation can run across a verse boundary, so each verse must stand alone.
+    """
+    if WJ_OPEN not in s and WJ_CLOSE not in s:
+        return s
+    # a close with no opener before it: the quotation began in an earlier verse
+    if WJ_CLOSE in s and (WJ_OPEN not in s or s.index(WJ_CLOSE) < s.index(WJ_OPEN)):
+        s = WJ_OPEN + s
+    if s.count(WJ_OPEN) > s.count(WJ_CLOSE):
+        s = s + WJ_CLOSE
+    return s
 
 
 def parse_book(path):
@@ -58,11 +81,15 @@ def parse_book(path):
             if text:
                 v = verses[cur]
                 v['text'] = (v['text'] + ' ' + text).strip()
-                if '\\wj' in body:
-                    v['wj'] = True
 
-    # verses that exist only as a footnoted variant carry no body text
-    return {k: v for k, v in verses.items() if v['text']}
+    out = {}
+    for k, v in verses.items():
+        if not v['text']:
+            continue                      # exists only as a footnoted variant
+        v['text'] = balance_wj(v['text'])
+        v['wj'] = WJ_OPEN in v['text']
+        out[k] = v
+    return out
 
 
 out = {}

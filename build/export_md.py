@@ -17,6 +17,9 @@ def passage(acct):
     parts = []
     for v in acct['verses']:
         txt = v['t'].get(tr)
+        if txt:
+            # \u0001/\u0002 delimit the words of Jesus; markdown has no red letter
+            txt = txt.replace('\u0001', '').replace('\u0002', '')
         parts.append(f"<sup>{v['v']}</sup> " + (txt if txt else f"_(not in {tr})_"))
     return ' '.join(parts) + "\n"
 

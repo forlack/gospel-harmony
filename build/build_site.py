@@ -434,8 +434,7 @@ function renderText(acct, code){
       s.innerHTML = '<span class="vn">'+v.v+'</span><span class="nov">not in '+
                     trName(code)+'</span> ';
     } else {
-      s.innerHTML = '<span class="vn">'+v.v+'</span>'+(v.wj?'<span class="wj">':'')+
-                    escapeHtml(txt)+(v.wj?'</span>':'')+' ';
+      s.innerHTML = '<span class="vn">'+v.v+'</span>'+markWj(escapeHtml(txt))+' ';
     }
     box.appendChild(s);
   });
@@ -462,6 +461,12 @@ function renderPassage(acct){
   return wrap;
 }
 function escapeHtml(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+/* \u0001 / \u0002 delimit the words of Jesus inside a verse (see parse_usfm.py) */
+const WJ_OPEN = "\u0001", WJ_CLOSE = "\u0002";
+function markWj(html){
+  return html.split(WJ_OPEN).join('<span class="wj">').split(WJ_CLOSE).join('</span>');
+}
+const plain = t => String(t).split(WJ_OPEN).join("").split(WJ_CLOSE).join("");
 
 /* ---------- main reading stream ---------- */
 function renderStream(){
@@ -564,7 +569,7 @@ function search(q){
   const needle = q.toLowerCase();
   const hits = [];
   for(const r of INDEX){
-    const text = r.t[tr] || r.t[Object.keys(r.t)[0]] || "";
+    const text = plain(r.t[tr] || r.t[Object.keys(r.t)[0]] || "");
     const at = text.toLowerCase().indexOf(needle);
     if(at>=0){ hits.push({...r,why:"text",text:text,at:at}); if(hits.length>=60) break; }
   }
@@ -593,7 +598,7 @@ function renderResults(q){
     b.appendChild(el("div","r1",NAMES[h.code]+" "+h.ref+(h.lead?"":" · parallel")));
     const body = el("div","r2");
     body.innerHTML = h.why==="text" ? snippet(h.text,h.at,q.trim().length)
-                                    : escapeHtml((h.t[tr]||"").slice(0,150));
+                                    : escapeHtml(plain(h.t[tr]||"").slice(0,150));
     b.appendChild(body);
     b.appendChild(el("div","r3","Event "+h.ev+" — "+escapeHtml(h.title)));
     b.onclick = ()=>{ closeResults(); goToRef(h.ev, h.full); };
